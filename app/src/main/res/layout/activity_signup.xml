@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background_color"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <ImageView
+        android:id="@+id/shape"
+        android:layout_width="250px"
+        android:layout_height="250px"
+        android:layout_gravity="center"
+        android:background="@drawable/user"
+        android:padding="16dp"/>
+
+    <!-- First Name -->
+    <TextView
+        android:id="@+id/label_firstname"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="First Name"
+        android:textColor="@color/black"
+        android:layout_marginLeft="20dp" />
+
+    <EditText
+        android:id="@+id/firstname"
+        android:layout_width="550px"
+        android:layout_height="wrap_content"
+        android:hint="First Name"
+        android:inputType="textPersonName"
+        android:padding="12dp"
+        android:textColor="@color/black"
+        android:background="@drawable/border_button"
+        android:layout_marginLeft="20dp" />
+
+    <!-- Last Name -->
+    <TextView
+        android:id="@+id/label_lastname"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Last Name"
+        android:textColor="@color/black"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="20px" />
+
+    <EditText
+        android:id="@+id/lastname"
+        android:layout_width="550px"
+        android:layout_height="wrap_content"
+        android:hint="Last Name"
+        android:inputType="textPersonName"
+        android:padding="12dp"
+        android:textColor="@color/black"
+        android:background="@drawable/border_button"
+        android:layout_marginLeft="20dp" />
+
+    <!-- Username -->
+    <TextView
+        android:id="@+id/label_username"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Username"
+        android:textColor="@color/black"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="20px" />
+
+    <EditText
+        android:id="@+id/username"
+        android:layout_width="550px"
+        android:layout_height="wrap_content"
+        android:hint="Username"
+        android:inputType="textPersonName"
+        android:padding="12dp"
+        android:textColor="@color/black"
+        android:background="@drawable/border_button"
+        android:layout_marginLeft="20dp" />
+
+    <!-- Email -->
+    <TextView
+        android:id="@+id/label_email"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Email"
+        android:textColor="@color/black"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="20px" />
+
+    <EditText
+        android:id="@+id/email"
+        android:layout_width="550px"
+        android:layout_height="wrap_content"
+        android:hint="Email"
+        android:inputType="textEmailAddress"
+        android:padding="12dp"
+        android:textColor="@color/black"
+        android:background="@drawable/border_button"
+        android:layout_marginLeft="20dp" />
+
+    <!-- Password -->
+    <TextView
+        android:id="@+id/label_password"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Password"
+        android:textColor="@color/black"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="20px" />
+
+    <EditText
+        android:id="@+id/password"
+        android:layout_width="550px"
+        android:layout_height="wrap_content"
+        android:hint="Password"
+        android:inputType="textPassword"
+        android:padding="12dp"
+        android:textColor="@color/black"
+        android:background="@drawable/border_button"
+        android:layout_marginLeft="20dp" />
+
+    <!-- Confirm Password -->
+    <TextView
+        android:id="@+id/label_confirmpassword"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Confirm Password"
+        android:textColor="@color/black"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="20px" />
+
+    <EditText
+        android:id="@+id/confirmpassword"
+        android:layout_width="550px"
+        android:layout_height="wrap_content"
+        android:hint="Confirm Password"
+        android:inputType="textPassword"
+        android:padding="12dp"
+        android:textColor="@color/black"
+        android:background="@drawable/border_button"
+        android:layout_marginLeft="20dp" />
+
+    <!-- Submit Button -->
+    <Button
+        android:id="@+id/profile"
+        android:layout_width="450px"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:layout_marginTop="50dp"
+        android:background="@drawable/border_button"
+        android:padding="12dp"
+        android:text="Submit"
+        android:textColor="@android:color/black"
+        android:layout_marginLeft="50dp" />
+
+    <!-- SignIn Button -->
+    <Button
+        android:id="@+id/button2"
+        android:layout_width="450px"
+        android:layout_height="wrap_content"
+        android:background="@drawable/border_button"
+        android:layout_marginTop="8dp"
+        android:padding="12dp"
+        android:text="SignIn"
+        android:textColor="@android:color/black"
+        android:layout_marginLeft="50dp" />
+
+</LinearLayout>
